@@ -51,7 +51,7 @@ Software Engineer with 2+ years of experience in application development, React.
 
 ## 📫 Let's Connect
 
-- LinkedIn: [Add your LinkedIn URL]
+- LinkedIn: https://www.linkedin.com/in/shivani-vishwakarma-b42330241/
 - GitHub: https://github.com/shivanivish219-cloud
 
 ⭐ Thanks for visiting my profile!
