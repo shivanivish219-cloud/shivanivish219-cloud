@@ -1,81 +1,57 @@
 # Hi, I'm Shivani Vishwakarma 👋
 
-### Aspiring Frontend Developer | React.js | Building Modern Web Applications
+### Software Engineer | React.js Developer | JavaScript | Frontend & Full-Stack Development
 
-I build responsive, user-friendly web applications with React and JavaScript, and I'm expanding into full-stack development with Node.js, Express, and MongoDB.
+Software Engineer with 2+ years of experience in application development, React.js, debugging, and REST API integration. Currently working at TCS, with hands-on experience building interactive dashboards, reusable UI components, and responsive web applications.
 
----
+## 💼 About Me
 
-## About Me
+- Software Engineer at Tata Consultancy Services (TCS)
+- Experienced in React.js, JavaScript, and frontend development
+- Hands-on experience with REST APIs, JWT authentication, and application debugging
+- Building full-stack applications using Node.js, Express.js, and MongoDB
+- Interested in clean code, reusable components, and scalable applications
+- Open to React.js Developer and Frontend Developer opportunities
 
-- 💼 Software Engineer @ TCS, Open to Frontend Developer opportunities.
-- ⚛️ Focused on **React.js**, component architecture, and clean UI design
-- 🌱 Currently learning **Node.js, Express.js, MongoDB & Advanced React**
-- 🎓 BBA graduate with a **Six Sigma Green Belt** certification
-- 🚀 Interested in reusable components, state management, and responsive design
-- 🎯 Open to Frontend Developer opportunities
+## 🛠️ Tech Stack
 
----
+**Frontend:** HTML5, CSS3, JavaScript, React.js
 
-## Tech Stack
+**Backend:** Node.js, Express.js, REST APIs
 
-**Frontend**
+**Database:** MongoDB
 
-![HTML](https://skillicons.dev/icons?i=html)
-![CSS](https://skillicons.dev/icons?i=css)
-![JavaScript](https://skillicons.dev/icons?i=js)
-![React](https://skillicons.dev/icons?i=react)
-![Vite](https://skillicons.dev/icons?i=vite)
-![Styled Components](https://skillicons.dev/icons?i=styledcomponents)
+**Authentication:** JWT, bcrypt
 
-**Backend & Database**
+**Tools:** Git, GitHub, Postman, VS Code
 
-![Node.js](https://skillicons.dev/icons?i=nodejs)
-![Express](https://skillicons.dev/icons?i=express)
-![MongoDB](https://skillicons.dev/icons?i=mongodb)
+## 🚀 Featured Projects
 
-**Tools**
+**Tripify – Travel Planner**
+- Full-stack travel planning application
+- React.js, Node.js, Express.js, MongoDB
+- Authentication, booking workflows, and weather API integration
 
-![Git](https://skillicons.dev/icons?i=git)
-![GitHub](https://skillicons.dev/icons?i=github)
-![VS Code](https://skillicons.dev/icons?i=vscode)
-![Postman](https://skillicons.dev/icons?i=postman)
-![npm](https://skillicons.dev/icons?i=npm)
+**BlogHub – Content Management System**
+- Full-stack blogging platform
+- React.js, Node.js, Express.js, MongoDB
+- CRUD operations, JWT authentication, comments, and admin dashboard
 
----
+**GitHub Profiler**
+- GitHub user search and profile exploration
+- React Router, Context API, Styled Components
+- Dark and light theme support
 
-## Featured Projects
+## 🌱 Currently Improving
 
-### 🔹 GitHub Profiler
-Search GitHub users and explore their repositories, followers, and following. Built with React Router, styled-components, and a full dark/light theme system using Context API and localStorage persistence.
+- Advanced React.js and performance optimization
+- JavaScript and Data Structures & Algorithms
+- Node.js and backend development
+- System Design fundamentals
 
-### 🔹 Tripify
-A full-stack travel planner with authentication, bookings, and payments. Built with a Vite + React frontend and a Node.js/Express/MongoDB backend, including a live weather widget and REST API integration.
+## 📫 Let's Connect
 
+- LinkedIn: [Add your LinkedIn URL]
+- GitHub: https://github.com/shivanivish219-cloud
 
----
-
-## GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shivanivish219-cloud&show_icons=true&theme=tokyonight)
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=shivanivish219-cloud&theme=tokyonight)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shivanivish219-cloud&layout=compact&theme=tokyonight)
-
----
-
-## Currently Learning
-
-- Advanced React.js & Performance Optimization
-- Node.js & Express.js
-- MongoDB
-- System Design Fundamentals
-
----
-
-## Connect With Me
-
-[![GitHub](https://skillicons.dev/icons?i=github)](https://github.com/shivanivish219-cloud)
-
----
-
-⭐ Thanks for visiting my profile — feel free to explore my repositories.
+⭐ Thanks for visiting my profile!
